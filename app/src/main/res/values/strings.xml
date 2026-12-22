@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Tool Local</string>
+
+    <!-- Navigation -->
+    <string name="tab_sort">Sắp Xếp</string>
+    <string name="tab_batch">Sim lô</string>
+
+    <!-- Actions -->
+    <string name="action_paste">Dán</string>
+    <string name="action_clear">Xóa</string>
+    <string name="action_copy_all">Sao chép tất cả</string>
+    <string name="action_copied">Đã chép</string>
+
+    <!-- Sort Tab -->
+    <string name="sort_input_placeholder">8401234567890123\n8400001112223334\n8409998887776665</string>
+    <string name="sort_copied_message">Đã sao chép %1$d serial</string>
+    <string name="sort_paste_empty">Bộ nhớ tạm đang trống</string>
+
+    <!-- Batch Tab -->
+    <string name="batch_start_label">Serial bắt đầu</string>
+    <string name="batch_qty_label">Số lượng</string>
+    <string name="batch_end_label">Serial kết thúc</string>
+    <string name="batch_copied_message">Đã sao chép %1$d serial</string>
+
+    <!-- Count Label -->
+    <string name="result_count_label">Số lượng: %1$d</string>
+
+    <!-- Validation Errors -->
+    <string name="error_start_required">Nhập serial bắt đầu</string>
+    <string name="error_digits_only">Chỉ nhập chữ số</string>
+    <string name="error_invalid_quantity">Số lượng phải &gt; 0</string>
+    <string name="error_end_required">Nhập số lượng hoặc serial kết thúc</string>
+    <string name="error_end_less_than_start">Serial kết thúc phải ≥ bắt đầu</string>
+    <string name="error_batch_too_large">Tối đa %1$,d serial</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_paste_input">Dán từ bộ nhớ tạm</string>
+    <string name="cd_clear_input">Xóa nội dung</string>
+</resources>

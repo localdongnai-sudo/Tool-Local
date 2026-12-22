@@ -1,0 +1,6 @@
+{
+  "name": "Tool Local",
+  "description": "Công cụ sắp xếp dãy số serial 840 và tạo dãy số Sim lô nhanh chóng",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
